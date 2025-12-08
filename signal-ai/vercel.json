@@ -1,0 +1,8 @@
+{
+    "crons": [
+        {
+            "path": "/api/slack/push-daily",
+            "schedule": "30 3 * * *"
+        }
+    ]
+}
